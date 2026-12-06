@@ -82,5 +82,23 @@ const projects = [
       ['Pip entiende lenguaje natural en ES/EN y usa datos reales de la tienda para consultar stock por tono, precios, ingredientes y pedidos, recomendar, comparar y añadir a la bolsa.', 'Pip understands natural language in ES/EN and uses actual store data to check shade stock, prices, ingredients and orders, make recommendations, compare and add to the bag.'],
       ['Tienda bilingüe ES/EN.', 'Bilingual ES/EN store.']
     ]
+  },
+  {
+    slug: 'ferrous', name: 'FERROUS', sector: ['Utensilios de cocina · E-commerce', 'Cookware · E-commerce'],
+    tags: ['E-commerce', 'WebGL', ['Envíos', 'Shipping']], languages: 'EN',
+    colors: [['Hollín','Soot','#141210'],['Hueso','Bone','#EFE9DF'],['Metal fundido','Molten','#FF5A1F'],['Pátina','Patina','#2F6B5A']], accent: '#FF5A1F',
+    fonts: 'Anybody + Instrument Sans + Martian Mono', tech: 'Three.js · WebGL · Web Workers',
+    live: 'https://danielquinteroraz-creator.github.io/ferrous-shop/', code: 'ferrous-shop',
+    shots: [['ferrous-home', 'Portada de FERROUS con metal fundido y sartén 3D', 'FERROUS homepage with molten metal and a 3D skillet'], ['ferrous-product', 'Visor 3D de producto en FERROUS', 'FERROUS 3D product viewer'], ['ferrous-mobile', 'FERROUS en móvil', 'FERROUS on mobile', true]],
+    challenge: ["Diseñar una tienda de productos físicos que lleve cada pedido del pago a la etiqueta de envío, el número de seguimiento y el correo al cliente, con una identidad que no parezca de plantilla.", "Design a physical-goods store that takes every order from payment to shipping label, tracking number and customer email, with an identity that doesn’t look like a template."],
+    solution: ["Una fundición ficticia de Pittsburgh: metal fundido en tiempo real que reacciona al cursor, piezas modeladas en 3D y tipografía condensada enorme. Detrás, un flujo completo de compra, envío y seguimiento.", "A fictional Pittsburgh foundry: real-time molten metal that reacts to the cursor, 3D-modeled cookware and huge condensed type. Behind it, a complete purchase, shipping and tracking flow."],
+    features: [
+      ["Hero con shader de metal fundido que reacciona al cursor y una sartén 3D que se enfría al hacer scroll.", "Hero with a molten-metal shader that reacts to the cursor and a 3D skillet that cools as you scroll."],
+      ["Showroom horizontal con 9 piezas modeladas en 3D, visor con zoom, modo calor y corte transversal.", "Horizontal showroom with 9 3D-modeled pieces, plus a viewer with zoom, heat mode and cross-section."],
+      ["Botones magnéticos, tilt 3D y carrito con animación de ascua.", "Magnetic buttons, 3D tilt and an ember animation when adding to the cart."],
+      ["Checkout con tarifas de USPS, UPS, FedEx y DHL por peso, volumen y zona, y pago de prueba con tarjeta o PayPal.", "Checkout with USPS, UPS, FedEx and DHL rates by weight, size and zone, plus test payment by card or PayPal."],
+      ["Etiqueta de envío 4×6, albarán, número de seguimiento, historial en la cuenta del cliente y correos de envío y entrega.", "4×6 shipping label, packing slip, tracking number, timeline in the customer account, and shipped and delivered emails."],
+      ["Panel de administración para productos, fotos, inventario y pedidos.", "Admin panel for products, photos, inventory and orders."]
+    ]
   }
 ];

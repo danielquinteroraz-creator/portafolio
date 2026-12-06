@@ -95,6 +95,7 @@ const projects = [
     features: [
       ["Hero con shader de metal fundido que reacciona al cursor y una sartén 3D que se enfría al hacer scroll.", "Hero with a molten-metal shader that reacts to the cursor and a 3D skillet that cools as you scroll."],
       ["Showroom horizontal con 9 piezas modeladas en 3D, visor con zoom, modo calor y corte transversal.", "Horizontal showroom with 9 3D-modeled pieces, plus a viewer with zoom, heat mode and cross-section."],
+      ["Buscador con sugerencias, menú de categorías, carruseles con valoraciones y promesa de envío, filtros laterales y lista de favoritos.", "Search with live suggestions, category menu, carousels with ratings and delivery promises, sidebar filters and a wishlist."],
       ["Botones magnéticos, tilt 3D y carrito con animación de ascua.", "Magnetic buttons, 3D tilt and an ember animation when adding to the cart."],
       ["Checkout con tarifas de USPS, UPS, FedEx y DHL por peso, volumen y zona, y pago de prueba con tarjeta o PayPal.", "Checkout with USPS, UPS, FedEx and DHL rates by weight, size and zone, plus test payment by card or PayPal."],
       ["Etiqueta de envío 4×6, albarán, número de seguimiento, historial en la cuenta del cliente y correos de envío y entrega.", "4×6 shipping label, packing slip, tracking number, timeline in the customer account, and shipped and delivered emails."],

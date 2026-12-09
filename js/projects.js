@@ -1,35 +1,23 @@
 const projects = [
   {
-    slug: 'astro', name: 'ASTRO', sector: ['Moda · E-commerce', 'Fashion · E-commerce'],
-    tags: ['E-commerce', 'PWA', 'ES / EN'], languages: 'ES / EN',
-    colors: [['Hueso', 'Bone', '#F3EFE8'], ['Tinta', 'Ink', '#161514'], ['Bronce', 'Bronze', '#9C6B3C']], accent: '#9C6B3C',
-    fonts: 'Cormorant Garamond + Manrope', tech: 'PWA',
-    live: 'https://astro-studio-web.netlify.app', code: 'astro-web',
-    shots: [['astro-home', 'Portada editorial de ASTRO', 'ASTRO editorial homepage'], ['astro-product', 'Ficha de producto ASTRO', 'ASTRO product page'], ['astro-mobile', 'Tienda ASTRO en móvil', 'ASTRO store on mobile', true]],
-    challenge: ['Llevar el lujo silencioso a una tienda de moda fácil de explorar e instalar.', 'Bring quiet luxury to a fashion store that is easy to browse and install.'],
-    solution: ['Minimalismo editorial con fondos hueso, titulares con serif, detalles en bronce e imágenes de producto generadas con IA.', 'Editorial minimalism with bone-colored backgrounds, serif headlines, bronze details and AI-generated product images.'],
+    slug: 'ferrous', name: 'FERROUS', sector: ['Utensilios de cocina · E-commerce', 'Cookware · E-commerce'],
+    tags: ['E-commerce', 'WebGL', ['Chatbot IA', 'AI chatbot']], languages: 'EN',
+    colors: [['Hollín','Soot','#141210'],['Hueso','Bone','#EFE9DF'],['Metal fundido','Molten','#FF5A1F'],['Pátina','Patina','#2F6B5A']], accent: '#FF5A1F',
+    services: ["Diseño de tienda, 3D en tiempo real, integración de envíos y chatbot con IA","Store design, real-time 3D, shipping integration and AI chatbot"],
+    fonts: 'Anybody + Instrument Sans + Martian Mono', tech: 'Three.js · WebGL · Web Workers · Cloudflare Workers AI',
+    live: 'https://danielquinteroraz-creator.github.io/ferrous-shop/', code: 'ferrous-shop',
+    shots: [['ferrous-home', 'Portada de FERROUS con metal fundido y sartén 3D', 'FERROUS homepage with molten metal and a 3D skillet'], ['ferrous-product', 'Visor 3D de producto en FERROUS', 'FERROUS 3D product viewer'], ["ferrous-chat","Asistente con IA de FERROUS recomendando sartenes y calculando un envío","FERROUS AI assistant recommending skillets and quoting shipping"], ['ferrous-mobile', 'FERROUS en móvil', 'FERROUS on mobile', true]],
+    challenge: ["Diseñar una tienda de productos físicos que lleve cada pedido del pago a la etiqueta de envío, el número de seguimiento y el correo al cliente, con una identidad que no parezca de plantilla.", "Design a physical-goods store that takes every order from payment to shipping label, tracking number and customer email, with an identity that doesn’t look like a template."],
+    solution: ["Una fundición ficticia de Pittsburgh: metal fundido en tiempo real que reacciona al cursor, piezas modeladas en 3D y tipografía condensada enorme. Detrás, un flujo completo de compra, envío y seguimiento. Ask the Foundry usa Llama 3.3 70B en Cloudflare Workers AI a través de un Worker que mantiene las credenciales fuera del navegador y muestra recomendaciones en tarjetas con la opción de añadir al carrito.", "A fictional Pittsburgh foundry: real-time molten metal that reacts to the cursor, 3D-modeled cookware and huge condensed type. Behind it, a complete purchase, shipping and tracking flow. Ask the Foundry uses Llama 3.3 70B on Cloudflare Workers AI through a Worker that keeps credentials out of the browser and displays recommendations as cards with an Add to cart option."],
     features: [
-      ['Portada editorial, presentación de marca y tienda por categorías.', 'Editorial homepage, brand introduction and shopping by category.'],
-      ['Catálogo con filtros por categoría, talla y precio, y opciones de orden.', 'Catalog with category, size and price filters and sorting options.'],
-      ['16 fichas de producto con tallas, colores y galería.', '16 product pages with sizes, colors and image galleries.'],
-      ['Carrito persistente, checkout de demostración con confirmación y contacto.', 'Persistent cart, demo checkout with confirmation and contact.'],
-      ['Experiencia bilingüe ES/EN y PWA con modo sin conexión y botón de instalación.', 'Bilingual ES/EN experience and PWA with offline support and an install button.']
-    ]
-  },
-  {
-    slug: 'wook', name: 'WOOK', sector: ['Gastronomía · Restaurante', 'Hospitality · Restaurant'],
-    tags: [['Diseño web', 'Web design'], ['Reservas', 'Booking'], 'ES / EN'], languages: 'ES / EN',
-    colors: [['Negro', 'Black', '#0A090B'], ['Dorado', 'Gold', '#C9A45C'], ['Morado', 'Purple', '#2B1636']], accent: '#C9A45C',
-    fonts: 'Playfair Display + Jost', tech: ['Calendario web propio', 'Custom web calendar'],
-    live: 'https://restaurante-wook.netlify.app', code: 'restaurante-wook',
-    shots: [['wook-home', 'Portada cinematográfica de WOOK', 'WOOK cinematic homepage'], ['wook-menu', 'Carta del restaurante WOOK', 'WOOK restaurant menu'], ['wook-mobile', 'WOOK en móvil', 'WOOK on mobile', true]],
-    challenge: ['Presentar un restaurante de cocina asiática contemporánea y facilitar el paso de consultar la carta a reservar una mesa.', 'Introduce a contemporary Asian restaurant and make it easy to go from browsing the menu to booking a table.'],
-    solution: ['Una portada cinematográfica y fotografía gastronómica generada con IA marcan el tono. La carta y el calendario propio organizan la información para planear la visita.', 'A cinematic homepage and AI-generated food photography set the tone. The menu and custom calendar organize the essentials for planning a visit.'],
-    features: [
-      ['Portada y página del restaurante con historia, chef, horarios y ubicación.', 'Homepage and restaurant page with its story, chef, hours and location.'],
-      ['Carta por secciones, etiquetas dietéticas y menú degustación.', 'Sectioned menu, dietary labels and tasting menu.'],
-      ['Calendario de reservas con días cerrados o completos, franjas horarias, número de comensales, validación y confirmación.', 'Booking calendar with closed or fully booked days, time slots, party size, validation and confirmation.'],
-      ['Sitio bilingüe ES/EN.', 'Bilingual ES/EN site.']
+      ["Hero con shader de metal fundido que reacciona al cursor y una sartén 3D que se enfría al hacer scroll.", "Hero with a molten-metal shader that reacts to the cursor and a 3D skillet that cools as you scroll."],
+      ["Asistente con IA (“Ask the Foundry”) que recomienda productos del catálogo real, calcula envíos exactos y consulta pedidos; responde en el idioma del cliente y funciona sin conexión si la IA no está disponible.","AI assistant (“Ask the Foundry”) that recommends real catalog products, quotes exact shipping and looks up orders; it replies in the shopper’s language and keeps working offline if the AI is unavailable."],
+      ["Showroom horizontal con 9 piezas modeladas en 3D, visor con zoom, modo calor y corte transversal.", "Horizontal showroom with 9 3D-modeled pieces, plus a viewer with zoom, heat mode and cross-section."],
+      ["Buscador con sugerencias, menú de categorías, carruseles con valoraciones y promesa de envío, filtros laterales y lista de favoritos.", "Search with live suggestions, category menu, carousels with ratings and delivery promises, sidebar filters and a wishlist."],
+      ["Botones magnéticos, tilt 3D y carrito con animación de ascua.", "Magnetic buttons, 3D tilt and an ember animation when adding to the cart."],
+      ["Checkout con tarifas de USPS, UPS, FedEx y DHL por peso, volumen y zona, y pago de prueba con tarjeta o PayPal.", "Checkout with USPS, UPS, FedEx and DHL rates by weight, size and zone, plus test payment by card or PayPal."],
+      ["Etiqueta de envío 4×6, albarán, número de seguimiento, historial en la cuenta del cliente y correos de envío y entrega.", "4×6 shipping label, packing slip, tracking number, timeline in the customer account, and shipped and delivered emails."],
+      ["Panel de administración para productos, fotos, inventario y pedidos.", "Admin panel for products, photos, inventory and orders."]
     ]
   },
   {
@@ -64,42 +52,6 @@ const projects = [
       ['Partidas con detalle de los 10 jugadores y las rondas.', 'Match details covering all 10 players and individual rounds.'],
       ['Agentes, mapas, armas, temporadas, favoritos y ajustes.', 'Agents, maps, weapons, seasons, favorites and settings.'],
       ['App nativa Android con Capacitor y funcionamiento sin conexión.', 'Native Android app built with Capacitor, with offline support.']
-    ]
-  },
-  {
-    slug: 'petal-and-pigment', name: 'PETAL & PIGMENT', sector: ['Belleza · E-commerce', 'Beauty · E-commerce'],
-    tags: ['E-commerce', 'Chatbot', 'ES / EN'], languages: 'ES / EN',
-    colors: [['Crema', 'Cream', '#FFF6EE'], ['Cacao', 'Cocoa', '#2A1A17'], ['Cereza', 'Cherry', '#D7263D'], ['Pétalo', 'Petal', '#F7C6C7'], ['Mantequilla', 'Butter', '#F4E3B1']], accent: '#D7263D',
-    fonts: 'Fraunces + Instrument Sans', tech: ['Procesamiento de imagen en navegador · Chatbot', 'Browser-based image processing · Chatbot'],
-    live: 'https://petal-and-pigment.netlify.app', code: 'petal-and-pigment',
-    shots: [['pp-home', 'Portada de Petal & Pigment', 'Petal & Pigment homepage'], ['pp-shop', 'Tienda de Petal & Pigment', 'Petal & Pigment storefront'], ['pp-chat', 'Chatbot Pip en móvil', 'Pip chatbot on mobile', true]],
-    challenge: ['Ayudar a quien compra maquillaje y cuidado de la piel a elegir un tono, armar una rutina y consultar disponibilidad.', 'Help makeup and skincare shoppers find a shade, build a routine and check availability.'],
-    solution: ['La paleta de crema, cacao, cereza, pétalo y mantequilla enmarca el catálogo. Shade Finder y Pip incorporan asesoría durante la compra.', 'A palette of cream, cocoa, cherry, petal and butter frames the catalog. Shade Finder and Pip offer guidance while shopping.'],
-    features: [
-      ['24 productos con tonos y stock por tono, tienda con filtros y fichas con reseñas.', '24 products with shade-level stock, store filters and product pages with reviews.'],
-      ['Shade Finder con cuestionario y coincidencia de tono por foto procesada en el navegador. Herramienta «Arma tu rutina».', 'Shade Finder with a quiz and photo-based shade matching processed in the browser. Build Your Routine tool.'],
-      ['Bolsa con códigos de descuento y muestras, checkout y seguimiento de pedido.', 'Shopping bag with discount codes and samples, checkout and order tracking.'],
-      ['Pip entiende lenguaje natural en ES/EN y usa datos reales de la tienda para consultar stock por tono, precios, ingredientes y pedidos, recomendar, comparar y añadir a la bolsa.', 'Pip understands natural language in ES/EN and uses actual store data to check shade stock, prices, ingredients and orders, make recommendations, compare and add to the bag.'],
-      ['Tienda bilingüe ES/EN.', 'Bilingual ES/EN store.']
-    ]
-  },
-  {
-    slug: 'ferrous', name: 'FERROUS', sector: ['Utensilios de cocina · E-commerce', 'Cookware · E-commerce'],
-    tags: ['E-commerce', 'WebGL', ['Envíos', 'Shipping']], languages: 'EN',
-    colors: [['Hollín','Soot','#141210'],['Hueso','Bone','#EFE9DF'],['Metal fundido','Molten','#FF5A1F'],['Pátina','Patina','#2F6B5A']], accent: '#FF5A1F',
-    fonts: 'Anybody + Instrument Sans + Martian Mono', tech: 'Three.js · WebGL · Web Workers',
-    live: 'https://danielquinteroraz-creator.github.io/ferrous-shop/', code: 'ferrous-shop',
-    shots: [['ferrous-home', 'Portada de FERROUS con metal fundido y sartén 3D', 'FERROUS homepage with molten metal and a 3D skillet'], ['ferrous-product', 'Visor 3D de producto en FERROUS', 'FERROUS 3D product viewer'], ['ferrous-mobile', 'FERROUS en móvil', 'FERROUS on mobile', true]],
-    challenge: ["Diseñar una tienda de productos físicos que lleve cada pedido del pago a la etiqueta de envío, el número de seguimiento y el correo al cliente, con una identidad que no parezca de plantilla.", "Design a physical-goods store that takes every order from payment to shipping label, tracking number and customer email, with an identity that doesn’t look like a template."],
-    solution: ["Una fundición ficticia de Pittsburgh: metal fundido en tiempo real que reacciona al cursor, piezas modeladas en 3D y tipografía condensada enorme. Detrás, un flujo completo de compra, envío y seguimiento.", "A fictional Pittsburgh foundry: real-time molten metal that reacts to the cursor, 3D-modeled cookware and huge condensed type. Behind it, a complete purchase, shipping and tracking flow."],
-    features: [
-      ["Hero con shader de metal fundido que reacciona al cursor y una sartén 3D que se enfría al hacer scroll.", "Hero with a molten-metal shader that reacts to the cursor and a 3D skillet that cools as you scroll."],
-      ["Showroom horizontal con 9 piezas modeladas en 3D, visor con zoom, modo calor y corte transversal.", "Horizontal showroom with 9 3D-modeled pieces, plus a viewer with zoom, heat mode and cross-section."],
-      ["Buscador con sugerencias, menú de categorías, carruseles con valoraciones y promesa de envío, filtros laterales y lista de favoritos.", "Search with live suggestions, category menu, carousels with ratings and delivery promises, sidebar filters and a wishlist."],
-      ["Botones magnéticos, tilt 3D y carrito con animación de ascua.", "Magnetic buttons, 3D tilt and an ember animation when adding to the cart."],
-      ["Checkout con tarifas de USPS, UPS, FedEx y DHL por peso, volumen y zona, y pago de prueba con tarjeta o PayPal.", "Checkout with USPS, UPS, FedEx and DHL rates by weight, size and zone, plus test payment by card or PayPal."],
-      ["Etiqueta de envío 4×6, albarán, número de seguimiento, historial en la cuenta del cliente y correos de envío y entrega.", "4×6 shipping label, packing slip, tracking number, timeline in the customer account, and shipped and delivered emails."],
-      ["Panel de administración para productos, fotos, inventario y pedidos.", "Admin panel for products, photos, inventory and orders."]
     ]
   }
 ];

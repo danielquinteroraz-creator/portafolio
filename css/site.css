@@ -142,6 +142,7 @@
   .cambio-de-llaves { background: #e1e5f7; }
   .clutch { background: #242932; }
   .ferrous { background: #2a1a12; }
+  .wook { background: #1d1018; }
   .case-cover { padding: clamp(1rem, 5vw, 5rem); }
   .case-cover .browser { width: min(100%, 70rem); }
   .pair .phone { width: min(37%, 14rem); }

@@ -21,6 +21,24 @@ const projects = [
     ]
   },
   {
+    slug: 'wook', name: 'WOOK', sector: ['Gastronomía · Restaurante', 'Hospitality · Restaurant'],
+    tags: ['WebGL', 'GSAP', ['Reservas', 'Booking']], languages: 'ES / EN',
+    colors: [['Carbón', 'Charcoal', '#0B0809'], ['Brasa', 'Ember', '#FF4D1A'], ['Latón', 'Brass', '#C9A45C'], ['Ciruela', 'Plum', '#2B1636']], accent: '#FF4D1A',
+    services: ['Rediseño, dirección de arte, animación y sistema de reservas', 'Redesign, art direction, motion and booking system'],
+    fonts: 'Unbounded + Figtree + Geist Mono', tech: 'WebGL · GSAP (ScrollTrigger, SplitText, Flip) · Lenis',
+    live: 'https://danielquinteroraz-creator.github.io/restaurante-wook/', code: 'restaurante-wook',
+    shots: [['wook-home', 'Portada de WOOK con fuego generado en tiempo real dentro de las letras', 'WOOK homepage with real-time fire inside the letters'], ['wook-menu', 'Carta de WOOK a oscuras con un foco que ilumina el plato bajo el cursor', 'WOOK lights-out menu with a spotlight revealing the dish under the cursor'], ['wook-mobile', 'WOOK en móvil', 'WOOK on mobile', true]],
+    challenge: ['Rediseñar un restaurante de cocina asiática contemporánea para que no se pareciera a ninguna plantilla: sin foto de portada, con mucho carácter y animación de alto nivel, sin perder el paso de la carta a la reserva.', 'Redesign a contemporary Asian restaurant so it looks like no template: no photo hero, plenty of character and high-end motion, while keeping the path from menu to booking.'],
+    solution: ['El fuego del wok es el concepto: un shader WebGL genera llamas que solo se ven a través de las letras de WOOK y se apagan en humo al hacer scroll. La carta funciona como un comedor a oscuras donde el cursor es la única luz.', 'The wok fire is the concept: a WebGL shader generates flames seen only through the WOOK letters, dying into smoke as you scroll. The menu works like a dark dining room where the cursor is the only light.'],
+    features: [
+      ['Portada con fuego procedural en WebGL dentro de la tipografía; el cursor actúa como fuente de calor y cambia el peso de la letra más cercana.', 'Homepage with procedural WebGL fire inside the type; the cursor acts as a heat source and changes the weight of the nearest letter.'],
+      ['Carta “Lights out”: toda la página a oscuras salvo donde apunta el cursor, con fotos que se acercan, vapor y precios que se revelan; funciona con teclado y táctil y tiene botón para encender las luces.', '“Lights out” menu: the whole page is dark except where the cursor points, with dishes that zoom in, steam and prices that reveal themselves; it works with keyboard and touch and has a lights-on switch.'],
+      ['Scroll suave con Lenis y capítulos fijados con ScrollTrigger: cita de la chef palabra a palabra y una noche en horizontal con el color cambiando por hora.', 'Lenis smooth scroll and pinned ScrollTrigger chapters: the chef’s quote word by word and a horizontal night whose colour shifts by the hour.'],
+      ['Riel de comandas arrastrable con inercia, transiciones de página con cortina y cursor con etiquetas.', 'Draggable order rail with inertia, curtain page transitions and a labelled cursor.'],
+      ['Reserva por pasos con loader que se transforma y recibo que se imprime; todo bilingüe y con alternativa para movimiento reducido.', 'Step-by-step booking with a morphing loader and a printing receipt; fully bilingual with a reduced-motion fallback.']
+    ]
+  },
+  {
     slug: 'cambio-de-llaves', name: 'CAMBIO DE LLAVES', sector: ['Automoción · Colombia', 'Automotive · Colombia'],
     tags: ['Three.js', 'Android', ['Simuladores', 'Calculators']], languages: 'EN / ES',
     colors: [['Azul eléctrico', 'Electric blue', '#1636FF'], ['Blanco papel', 'Paper white', '#F7F7F4'], ['Negro', 'Black', '#0B0B0C']], accent: '#1636FF',

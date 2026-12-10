@@ -5,7 +5,7 @@ const projects = [
     colors: [['Hollín','Soot','#141210'],['Hueso','Bone','#EFE9DF'],['Metal fundido','Molten','#FF5A1F'],['Pátina','Patina','#2F6B5A']], accent: '#FF5A1F',
     services: ["Diseño de tienda, 3D en tiempo real, integración de envíos y chatbot con IA","Store design, real-time 3D, shipping integration and AI chatbot"],
     fonts: 'Anybody + Instrument Sans + Martian Mono', tech: 'Three.js · WebGL · Web Workers · Cloudflare Workers AI',
-    live: 'https://danielquinteroraz-creator.github.io/ferrous-shop/', code: 'ferrous-shop',
+    live: 'https://ferrous.crostudio.org/', code: 'ferrous-shop',
     shots: [['ferrous-home', 'Portada de FERROUS con metal fundido y sartén 3D', 'FERROUS homepage with molten metal and a 3D skillet'], ['ferrous-product', 'Visor 3D de producto en FERROUS', 'FERROUS 3D product viewer'], ["ferrous-chat","Asistente con IA de FERROUS recomendando sartenes y calculando un envío","FERROUS AI assistant recommending skillets and quoting shipping"], ['ferrous-mobile', 'FERROUS en móvil', 'FERROUS on mobile', true]],
     challenge: ["Diseñar una tienda de productos físicos que lleve cada pedido del pago a la etiqueta de envío, el número de seguimiento y el correo al cliente, con una identidad que no parezca de plantilla.", "Design a physical-goods store that takes every order from payment to shipping label, tracking number and customer email, with an identity that doesn’t look like a template."],
     solution: ["Una fundición ficticia de Pittsburgh: metal fundido en tiempo real que reacciona al cursor, piezas modeladas en 3D y tipografía condensada enorme. Detrás, un flujo completo de compra, envío y seguimiento. Ask the Foundry usa Llama 3.3 70B en Cloudflare Workers AI a través de un Worker que mantiene las credenciales fuera del navegador y muestra recomendaciones en tarjetas con la opción de añadir al carrito.", "A fictional Pittsburgh foundry: real-time molten metal that reacts to the cursor, 3D-modeled cookware and huge condensed type. Behind it, a complete purchase, shipping and tracking flow. Ask the Foundry uses Llama 3.3 70B on Cloudflare Workers AI through a Worker that keeps credentials out of the browser and displays recommendations as cards with an Add to cart option."],
@@ -26,7 +26,7 @@ const projects = [
     colors: [['Carbón', 'Charcoal', '#0B0809'], ['Brasa', 'Ember', '#FF4D1A'], ['Latón', 'Brass', '#C9A45C'], ['Ciruela', 'Plum', '#2B1636']], accent: '#FF4D1A',
     services: ['Rediseño, dirección de arte, animación y sistema de reservas', 'Redesign, art direction, motion and booking system'],
     fonts: 'Unbounded + Figtree + Geist Mono', tech: 'WebGL · GSAP (ScrollTrigger, SplitText, Flip) · Lenis',
-    live: 'https://danielquinteroraz-creator.github.io/restaurante-wook/', code: 'restaurante-wook',
+    live: 'https://wook.crostudio.org/', code: 'restaurante-wook',
     shots: [['wook-home', 'Portada de WOOK con fuego generado en tiempo real dentro de las letras', 'WOOK homepage with real-time fire inside the letters'], ['wook-menu', 'Carta de WOOK a oscuras con un foco que ilumina el plato bajo el cursor', 'WOOK lights-out menu with a spotlight revealing the dish under the cursor'], ['wook-mobile', 'WOOK en móvil', 'WOOK on mobile', true]],
     challenge: ['Rediseñar un restaurante de cocina asiática contemporánea para que no se pareciera a ninguna plantilla: sin foto de portada, con mucho carácter y animación de alto nivel, sin perder el paso de la carta a la reserva.', 'Redesign a contemporary Asian restaurant so it looks like no template: no photo hero, plenty of character and high-end motion, while keeping the path from menu to booking.'],
     solution: ['El fuego del wok es el concepto: un shader WebGL genera llamas que solo se ven a través de las letras de WOOK y se apagan en humo al hacer scroll. La carta funciona como un comedor a oscuras donde el cursor es la única luz.', 'The wok fire is the concept: a WebGL shader generates flames seen only through the WOOK letters, dying into smoke as you scroll. The menu works like a dark dining room where the cursor is the only light.'],
@@ -36,6 +36,25 @@ const projects = [
       ['Scroll suave con Lenis y capítulos fijados con ScrollTrigger: cita de la chef palabra a palabra y una noche en horizontal con el color cambiando por hora.', 'Lenis smooth scroll and pinned ScrollTrigger chapters: the chef’s quote word by word and a horizontal night whose colour shifts by the hour.'],
       ['Riel de comandas arrastrable con inercia, transiciones de página con cortina y cursor con etiquetas.', 'Draggable order rail with inertia, curtain page transitions and a labelled cursor.'],
       ['Reserva por pasos con loader que se transforma y recibo que se imprime; todo bilingüe y con alternativa para movimiento reducido.', 'Step-by-step booking with a morphing loader and a printing receipt; fully bilingual with a reduced-motion fallback.']
+    ]
+  },
+  {
+    slug: "aselectron", name: "AS ELECTRÓN", sector: ["Servicio técnico · Electrónica","Electronics repair · Service centre"],
+    tags: ["HTML/CSS/JS",["Google Maps","Google Maps"],["Multisede","Multi-location"]], languages: "ES",
+    colors: [["Papel","Paper","#F6F4EF"],["Tinta","Ink","#141414"],["Azul","Blue","#1F6FEB"]], accent: "#1F6FEB",
+    client: ["AS Electrón (propuesta de rediseño)","AS Electrón (redesign proposal)"], notice: ["Propuesta de rediseño para un centro de servicio real; no es el sitio oficial de AS Electrón.","Redesign proposal for a real service centre; not AS Electrón’s official website."],
+    services: ["Rediseño, arquitectura de contenido y contacto por sede","Redesign, content architecture and per-location contact"],
+    fonts: "Schibsted Grotesk", tech: "HTML · CSS · JavaScript · Google Maps embed",
+    live: "https://aselectron.crostudio.org/v3/", code: "as-electron",
+    shots: [["aselectron-home","Portada del centro de servicio técnico AS Electrón","AS Electrón service centre homepage"],["aselectron-sedes","Pestañas de las sedes de AS Electrón y mapa de ubicación","AS Electrón location tabs and map"],["aselectron-mobile","Portada de AS Electrón en un teléfono móvil","AS Electrón homepage on a mobile phone",true]],
+    challenge: ["Rediseñar el sitio de un centro de servicio técnico autorizado con tres sedes (Bogotá Sur, Bogotá Norte y Medellín) para que la información de contacto de cada sede sea clara y el sitio deje de parecer una plantilla.","Redesign the website of an authorised electronics service centre with three locations (Bogotá South, Bogotá North and Medellín) so each location’s contact details are clear and the site no longer looks like a template."],
+    solution: ["Una página editorial y minimalista, con una sección para cada servicio y cada sede, tipografía con carácter y solo los movimientos que ayudan: botones magnéticos sutiles y una banda de marcas autorizadas en movimiento.","A minimal, editorial page with a section for each service and location, characterful type and only motion that helps: subtle magnetic buttons and a moving band of authorised brands."],
+    features: [
+      ["Menú negro fijo con acceso directo a WhatsApp desde cualquier punto de la página.","Sticky black header with WhatsApp one tap away from anywhere on the page."],
+      ["Cada sede con su propia pestaña: dirección, WhatsApp, teléfono, horario, mapa de Google y botón “Cómo llegar”.","Each location has its own tab: address, WhatsApp, phone, opening hours, a Google map and a “Get directions” button."],
+      ["Secciones de reparación, instalación y proceso de servicio explicadas paso a paso.","Repair, installation and service-process sections explained step by step."],
+      ["Banda de marcas autorizadas (Sony, Kalley, Philips, AOC, Pioneer) de borde a borde, con botón de pausa y alternativa para movimiento reducido.","Edge-to-edge band of authorised brands (Sony, Kalley, Philips, AOC, Pioneer) with a pause button and a reduced-motion fallback."],
+      ["Preguntas frecuentes, mapas cargados bajo demanda y diseño adaptado a móvil.","FAQ, maps loaded on demand and a mobile-first layout."]
     ]
   },
   {

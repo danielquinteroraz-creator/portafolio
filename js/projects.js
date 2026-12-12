@@ -90,5 +90,24 @@ const projects = [
       ['Agentes, mapas, armas, temporadas, favoritos y ajustes.', 'Agents, maps, weapons, seasons, favorites and settings.'],
       ['App nativa Android con Capacitor y funcionamiento sin conexión.', 'Native Android app built with Capacitor, with offline support.']
     ]
+  },
+  {
+    slug: "nextup", name: "NEXT UP", sector: ["Deporte · Fundación","Sports · Foundation"],
+    tags: ["GSAP",["Cuenta atrás","Countdown"],["Kit de prensa","Press kit"]], languages: "EN",
+    colors: [["Negro","Black","#0A0A0A"],["Volt","Volt","#D4FF2E"],["Hueso","Bone","#F2EEE6"],["Césped","Turf","#26352B"]], accent: "#D4FF2E",
+    client: ["Concepto / marca ficticia","Concept / fictional brand"], notice: ["Proyecto conceptual: el atleta, la fundación y sus datos son ficticios.","Concept project: the athlete, the foundation and their figures are fictional."],
+    services: ["Landing de campaña, dirección de arte, animación y centro de medios","Campaign landing page, art direction, motion and media centre"],
+    fonts: "Big Shoulders Display + Host Grotesk + DM Mono", tech: "GSAP (ScrollTrigger, DrawSVG, SplitText) · Lenis",
+    live: "https://nextup.crostudio.org/", code: "next-up",
+    shots: [["nextup-home","Portada de NEXT UP con tipografía gigante, fotos en cápsulas y cuenta atrás","NEXT UP homepage with giant type, capsule photos and a countdown"],["nextup-run","Recorrido del atleta sobre un campo de fútbol americano","The athlete’s journey across a football field"],["nextup-mobile","NEXT UP en móvil","NEXT UP on mobile",true]],
+    challenge: ["Diseñar la landing de lanzamiento de una campaña para la fundación juvenil de un jugador profesional, con estética deportiva premium: cuenta atrás en vivo, centro de medios descargable y botones para compartir.","Design the launch landing page for a pro player’s youth foundation campaign with a premium athletic look: a live countdown, a downloadable media centre and share buttons."],
+    solution: ["Tipografía condensada enorme con fotos encajadas entre las letras y un marcador de cuenta atrás. La trayectoria del atleta se recorre en horizontal sobre un campo de fútbol americano: un balón avanza con el scroll y marca las yardas hasta la end zone. Los programas se presentan como jugadas que se dibujan solas.","Huge condensed type with photos set between the letters and a countdown scoreboard. The athlete’s journey runs horizontally across a football field: a ball advances with the scroll, counting yards to the end zone. Programs appear as plays that draw themselves."],
+    features: [
+      ["Cuenta atrás en vivo hasta el lanzamiento, configurable desde un solo archivo.","Live launch countdown, configurable from a single file."],
+      ["The Run: sección fijada con ScrollTrigger donde cinco paradas de distintos tamaños se reparten sobre el campo y un contador de yardas sigue el balón.","The Run: a pinned ScrollTrigger section with five stops of different sizes spread across the field and a yard counter following the ball."],
+      ["Playbook de programas en acordeón con diagramas de jugadas animados con DrawSVG.","Programs playbook accordion with play diagrams animated with DrawSVG."],
+      ["Centro de medios con filtros y descargas reales: logo, wordmark, plantillas para redes, nota de prensa, hoja de marca y .zip completo.","Media centre with filters and real downloads: logo, wordmark, social templates, press release, brand sheet and a full .zip."],
+      ["Botones para compartir, eventos de analítica listos para conectar y alternativa para movimiento reducido.","Share buttons, analytics events ready to connect and a reduced-motion fallback."]
+    ]
   }
 ];

@@ -210,3 +210,5 @@
   .taller-mobile { grid-template-columns: 1fr; justify-items: center; }
   .taller-mobile .phone { width: min(70%, 15rem); }
 }
+
+.project-summary { max-width: 34rem; margin: 0 0 1.4rem; color: var(--muted); font-size: 1.02rem; line-height: 1.55; }

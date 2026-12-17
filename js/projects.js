@@ -109,5 +109,25 @@ const projects = [
       ["Centro de medios con filtros y descargas reales: logo, wordmark, plantillas para redes, nota de prensa, hoja de marca y .zip completo.","Media centre with filters and real downloads: logo, wordmark, social templates, press release, brand sheet and a full .zip."],
       ["Botones para compartir, eventos de analítica listos para conectar y alternativa para movimiento reducido.","Share buttons, analytics events ready to connect and a reduced-motion fallback."]
     ]
+  },
+  {
+    slug: "heliora", name: "HELIORA", sector: ["Energía solar · WordPress","Solar energy · WordPress"],
+    tags: ["WordPress",["Calculadora solar","Solar calculator"],["Bilingüe","Bilingual"]], languages: "EN · ES",
+    colors: [["Noche","Night","#0F1420"],["Hueso","Bone","#F1ECE2"],["Mediodía","Noon","#FFB000"],["Silicio","Silicon","#2C46FF"]], accent: "#FFB000",
+    client: ["Concepto / marca ficticia","Concept / fictional brand"], notice: ["Proyecto conceptual: Heliora es una marca ficticia y sus precios, proyectos y testimonios son de ejemplo.","Concept project: Heliora is a fictional brand and its prices, projects and testimonials are samples."],
+    services: ["Tema de WordPress a medida, dirección de arte, animación y panel editable","Custom WordPress theme, art direction, motion and editable admin"],
+    fonts: "Geologica + Fragment Mono", tech: "WordPress (tema propio, PHP) · Polylang · GSAP (ScrollTrigger, DrawSVG, SplitText, Flip) · Lenis",
+    live: "https://heliora.crostudio.org/",
+    shots: [["heliora-home","Portada de Heliora con el arco del sol y la calculadora de ahorro","Heliora homepage with the sun arc and savings calculator"],["heliora-energy","Diagrama de cómo funciona la energía solar","Diagram of how solar energy works"],["heliora-kits","Comparativa de kits solares","Solar kit comparison"],["heliora-admin","Página de ajustes de Heliora en WordPress","Heliora settings page in WordPress"],["heliora-mobile","Heliora en móvil, en español","Heliora on mobile, in Spanish",true]],
+    challenge: ["Crear la web de una empresa instaladora de paneles solares en Arizona que venda por cotización, en inglés y español, y que el cliente pueda editar entera desde WordPress sin tocar código.","Build the website of a solar installer in Arizona that sells through quotes, in English and Spanish, and that the client can fully edit from WordPress without touching code."],
+    solution: ["La portada es el producto funcionando: un arco con el recorrido del sol, colocado en su posición real según la hora de Phoenix, sobre una calculadora de ahorro. Al mover la factura de luz se recalculan el sistema, los paneles, el ahorro y el retorno, y el botón lleva esos datos al formulario. Todo está hecho como un tema de WordPress propio, no con un constructor visual.","The homepage is the product working: an arc with the sun’s path, placed at its real position for the time in Phoenix, over a savings calculator. Moving the electric bill recalculates the system, panels, savings and payback, and the button carries those figures into the quote form. It is all built as a custom WordPress theme, not with a page builder."],
+    features: [
+      ["Calculadora de ahorro en vivo: sistema recomendado, número de paneles, ahorro mensual y a 25 años, retorno y CO₂ evitado.","Live savings calculator: recommended system, panel count, monthly and 25-year savings, payback and CO₂ avoided."],
+      ["Sol en su posición real según la hora de Phoenix, con modo noche.","Sun at its real position for the time in Phoenix, with a night mode."],
+      ["Diagrama “How it works” que se dibuja con el scroll y comparativa de kits como ficha técnica.","A “How it works” diagram that draws itself on scroll and a spec-sheet kit comparison."],
+      ["Formulario de cotización en 3 pasos: cada solicitud se guarda de forma privada en el panel y se avisa por correo.","3-step quote form: every request is stored privately in the admin and notified by email."],
+      ["Panel editable: kits, proyectos, testimonios y preguntas como secciones propias, y una página de ajustes con todos los textos y los parámetros de la calculadora.","Editable admin: kits, projects, testimonials and FAQs as their own sections, plus a settings page with every text and the calculator parameters."],
+      ["Bilingüe con Polylang e importador de contenido de ejemplo en un clic.","Bilingual with Polylang and a one-click demo content importer."]
+    ]
   }
 ];
